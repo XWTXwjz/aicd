@@ -1,0 +1,42 @@
+{
+  "name": "AICD",
+  "version": "1.5.0",
+  "versionCode": 10022,
+  "releasedAt": "2026-12-23",
+  "pageUrl": "https://gitee.com/XWTXwjz/aicd/releases",
+  "downloads": {
+    "windows": {
+      "file": "AICD-Server.exe",
+      "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.5.0/AICD-Server.exe",
+      "size": 27257988,
+      "sha256": "4c792d5967e47c7f14e1114a9a9df868319bc88929ff25d8d05805c9bc5cc321"
+    },
+    "console": {
+      "file": "AICD控制台.exe",
+      "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.5.0/AICD%E6%8E%A7%E5%88%B6%E5%8F%B0.exe",
+      "size": 9118154,
+      "sha256": "bbbee1f55169cb058fa2f859522fe92ed97643f426bcf62c73518f799291899d"
+    },
+    "android": {
+      "file": "aicd.apk",
+      "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.5.0/aicd.apk",
+      "size": 16782141,
+      "sha256": "c25c2af4695d322daf3c7d94b869095489f37aafc7d3b63d90fa3bd5a306976e",
+      "versionCode": 10022
+    },
+    "meta": {
+      "file": "aicd.meta.json",
+      "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.5.0/aicd.meta.json"
+    },
+    "checksums": {
+      "file": "SHA256SUMS.txt",
+      "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.5.0/SHA256SUMS.txt"
+    },
+    "releaseNotes": {
+      "file": "AICD-v1.5.0-Release-Notes.md",
+      "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.5.0/AICD-v1.5.0-Release-Notes.md"
+    }
+  },
+  "licenseMode": "offline-file",
+  "notes": "v1.5.0：新增 7 个官方 MOD（OBS、qBittorrent 下载进度、Home Assistant 智能家居、OctoPrint、Klipper/Moonraker、MQTT 读数、Steam 下载）；更新支持自动替换并重启；控制台新增英文版、全局搜索、8 套主题包、首次打开 3 步清单；最近删除可一键清空；关于页新增诊断包入口与 APK 版本提示。"
+}
