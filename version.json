@@ -32,8 +32,8 @@
     "android": {
       "file": "aicd.apk",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/aicd.apk",
-      "size": 16810813,
-      "sha256": "5e17662efee450779e34ba1170c3aa4278863b4b79ae7f7975acb64e521b5ec8",
+      "size": 16827259,
+      "sha256": "9647e0a9b0e17e922e2dd0b1e98770b007a5e257013b78e734a4fa299092024e",
       "versionCode": 10023
     },
     "meta": {
