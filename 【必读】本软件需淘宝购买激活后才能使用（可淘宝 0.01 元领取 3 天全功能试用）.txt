@@ -39,5 +39,5 @@
 
 五、这个仓库里有什么
   · 使用说明（README.md）、软件许可（LICENSE）、第三方声明（THIRD_PARTY_NOTICES.md）
-  · 版本信息（version.json）、更新说明（AICD-v1.5.0-Release-Notes.md）
+  · 版本信息（version.json）、更新说明（AICD-v1.6.0-Release-Notes.md）
   · 安装包只在 Releases（发行版）页面提供；仓库里不包含授权文件；体验授权与正式授权都需在淘宝下单后由客服签发。
