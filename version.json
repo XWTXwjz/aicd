@@ -8,20 +8,20 @@
     "windows": {
       "file": "AICD-Server.exe",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/AICD-Server.exe",
-      "size": 27370037,
-      "sha256": "1775cf0300629c475a3499e07a8daff9ec0d9b2378fd53ea19e76c7470622d99"
+      "size": 27390477,
+      "sha256": "7a9ba76523725f42d89fbfaa00d09d107da6e06f9405d691ccdcd25112ca2193"
     },
     "console": {
       "file": "AICD控制台.exe",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/AICD%E6%8E%A7%E5%88%B6%E5%8F%B0.exe",
-      "size": 9121041,
-      "sha256": "4ef4f8cdcdbf4b29b2cb10efb1b7bfaa541788be252d454a79099cb00c86ad7b"
+      "size": 9121294,
+      "sha256": "a58996fbbea26cea9cec8322a9f132f3d2a7205e3eb49a77a93e1ca50057f941"
     },
     "installer": {
       "file": "AICD-Setup-v1.6.0.exe",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/AICD-Setup-v1.6.0.exe",
-      "size": 60178649,
-      "sha256": "53876d5b99de25dfeb3510bc921c00a975345192965d428898c996827aec7538"
+      "size": 60201718,
+      "sha256": "c7ffc41847d57da5934a536d7d33284a7c34729504d31a8392df8f96b95066db"
     },
     "beta": {
       "file": "AICD-Beta-1.0.0.zip",
