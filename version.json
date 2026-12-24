@@ -8,20 +8,20 @@
     "windows": {
       "file": "AICD-Server.exe",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/AICD-Server.exe",
-      "size": 27390477,
-      "sha256": "7a9ba76523725f42d89fbfaa00d09d107da6e06f9405d691ccdcd25112ca2193"
+      "size": 27393739,
+      "sha256": "96784a1553c0b2a371b7c5dd3d5ecb1db3d952b5f07a20b8b37eb13c2a475115"
     },
     "console": {
       "file": "AICD控制台.exe",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/AICD%E6%8E%A7%E5%88%B6%E5%8F%B0.exe",
-      "size": 9121294,
-      "sha256": "a58996fbbea26cea9cec8322a9f132f3d2a7205e3eb49a77a93e1ca50057f941"
+      "size": 9120118,
+      "sha256": "b94a70da0aba07ca1637c7b43551d9aeed998f96a9c7717f318cbf8f7be45ef9"
     },
     "installer": {
       "file": "AICD-Setup-v1.6.0.exe",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/AICD-Setup-v1.6.0.exe",
-      "size": 60201718,
-      "sha256": "c7ffc41847d57da5934a536d7d33284a7c34729504d31a8392df8f96b95066db"
+      "size": 60226301,
+      "sha256": "9a74692923075fb960d5db2a054b14e0da818d9a549d8bc2a8131320337ed530"
     },
     "beta": {
       "file": "AICD-Beta-1.0.0.zip",
@@ -32,8 +32,8 @@
     "android": {
       "file": "aicd.apk",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/aicd.apk",
-      "size": 16827259,
-      "sha256": "9647e0a9b0e17e922e2dd0b1e98770b007a5e257013b78e734a4fa299092024e",
+      "size": 16831355,
+      "sha256": "44866427c6f6d9477f32a70172a1078bb9ba849d49a4c13aef9ba6e44d25c028",
       "versionCode": 10023
     },
     "meta": {
