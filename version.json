@@ -20,8 +20,8 @@
     "installer": {
       "file": "AICD-Setup-v1.6.0.exe",
       "url": "https://gitee.com/XWTXwjz/aicd/releases/download/v1.6.0/AICD-Setup-v1.6.0.exe",
-      "size": 60178430,
-      "sha256": "e315a9ad56198ed53c383f91591dac11946ee81449b433d97c7fff19e80c087f"
+      "size": 60178649,
+      "sha256": "53876d5b99de25dfeb3510bc921c00a975345192965d428898c996827aec7538"
     },
     "beta": {
       "file": "AICD-Beta-1.0.0.zip",
