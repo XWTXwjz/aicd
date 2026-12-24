@@ -38,5 +38,15 @@
     }
   },
   "licenseMode": "offline-file",
-  "notes": "v1.5.0：新增 7 个官方 MOD（OBS、qBittorrent 下载进度、Home Assistant 智能家居、OctoPrint、Klipper/Moonraker、MQTT 读数、Steam 下载）；更新支持自动替换并重启；控制台新增英文版、全局搜索、8 套主题包、首次打开 3 步清单；最近删除可一键清空；关于页新增诊断包入口与 APK 版本提示。"
+  "notes": "v1.5.0：新增 7 个官方 MOD（OBS、qBittorrent 下载进度、Home Assistant 智能家居、OctoPrint、Klipper/Moonraker、MQTT 读数、Steam 下载）；更新支持自动替换并重启；控制台新增英文版、全局搜索、8 套主题包、首次打开 3 步清单；最近删除可一键清空；关于页新增诊断包入口与 APK 版本提示。",
+  "highlights": [
+    "新增 7 个官方 MOD：OBS 录制状态、qBittorrent 下载进度、Home Assistant 智能家居、OctoPrint 3D 打印、Klipper/Moonraker、MQTT 读数、Steam 下载（MOD 工坊一键启用，默认关闭）",
+    "更新支持「自动替换并重启」：下载校验后一键换新并重新打开，失败自动回滚",
+    "控制台新增英文版（右上角 EN / 中文 切换，14 个页面全量翻译并记住选择）",
+    "顶栏全局搜索：输入关键字直接跳到对应功能页",
+    "新增 8 套一键主题包，含大字适老风格",
+    "首次使用 3 步清单：装 APK、配对设备、激活许可，照着做即可",
+    "壁纸与 MOD 的「最近删除」支持一键清空；关于页新增一键导出诊断包与 APK 版本提示",
+    "修复 9 个问题（数据源探测、Steam 路径拼接、MOD 权限默认值、语言按钮不同步等）"
+  ]
 }
